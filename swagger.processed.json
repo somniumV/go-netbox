@@ -76689,6 +76689,20 @@
           "type": "string",
           "x-nullable": true
         },
+        "mac_addresses": {
+          "title": "Primary MAC Address",
+          "cable": {
+            "$ref": "#/definitions/MACAddress"
+          },
+          "x-nullable": true
+        },
+        "primary_mac_address": {
+          "title": "Primary MAC Address",
+          "cable": {
+            "$ref": "#/definitions/MACAddress"
+          },
+          "x-nullable": true
+        },
         "speed": {
           "title": "Speed (Kbps)",
           "type": "integer",
